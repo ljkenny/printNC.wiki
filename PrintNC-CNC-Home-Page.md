@@ -44,7 +44,9 @@
   - Cisco PSU
     - Description of different models
     - Link to Sony conversion details/images
-  - Ball Screw information (1605 vs 1610)
+  - Ball Screw information
+    - 1605 is more accurate but speed will suffer
+    - 1610 is faster and has enough accuracy for the vast majority of use-cases
 
 - Cutters
   - Links to tried and tested
