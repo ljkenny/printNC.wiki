@@ -19,7 +19,7 @@
 
 - Frame size
   - Considerations
-    - Rigidity will suffer it it's too big
+    - Rigidity will suffer if it's too big
     - Potential for screw whip - mitigate by using a larger screw (2010)
 
 - Steel types/sizes
