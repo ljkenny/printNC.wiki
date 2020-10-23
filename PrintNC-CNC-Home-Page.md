@@ -39,7 +39,7 @@
   - Links to tried and tested
   - Types for different materials
     - Size (length, diameter, cutting width, etc)
-    - # of flutes
+    - Number of flutes
     - Coatings
 
 ## Assembling
