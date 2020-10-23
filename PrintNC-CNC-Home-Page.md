@@ -23,6 +23,7 @@
     - Potential for screw whip - mitigate by using a larger screw (2010)
 
 - Steel types/sizes
+  - Bigger is not always better (70mm x 50mm is optimum weight/strength)
 
 - Motors
   - NEMA 17 vs NEMA 23 (any greater than NEMA 23 is a waste)
