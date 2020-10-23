@@ -1,7 +1,9 @@
 ## What is PrintNC CNC
 
 - Description
+
 - History
+
 - Capabilities
   - Set expectations
   - Machinable materials
@@ -10,6 +12,7 @@
 ## Getting help from the community
 
 - Discord
+
 - Reddit
 
 ## Customisable Options
@@ -18,23 +21,30 @@
   - Considerations
     - Rigidity will suffer it it's too big
     - Potential for screw whip - mitigate by using a larger screw (2010)
+
 - Steel types/sizes
+
 - Motors
   - NEMA 17 vs NEMA 23 (any greater than NEMA 23 is a waste)
+
 - Controllers
   - PC vs MESA vs ??
+
 - Software
   - LinuxCNC vs GRBL vs RepRap
 
 ## Purchasing
 
 - Link to BoM
+
 - Links to 'tried and tested' products
+
 - Considerations and alternatives
   - Cisco PSU
     - Description of different models
     - Link to Sony conversion details/images
   - Ball Screw information (1605 vs 1610)
+
 - Cutters
   - Links to tried and tested
   - Types for different materials
@@ -47,9 +57,11 @@
 - Printing
   - Print profiles
   - Suggested orientation of parts during printing
+
 - Link to assembly guide
   - Complete with annotations (for later/current versions)
   - Consider moving the Build Assembly Guide to the Wiki, as it's more flexible (links) and fluid (easier to update)
+
 - Hints and tips
   - Squaring the Y axis
     - Pinch sticks
